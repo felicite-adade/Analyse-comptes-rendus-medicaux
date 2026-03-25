@@ -1,0 +1,130 @@
+{
+    "total_consultations": 30,
+    "age_moyen": 28.866666666666667,
+    "top_symptomes": [
+        [
+            "fièvre",
+            6
+        ],
+        [
+            "douleurs",
+            5
+        ],
+        [
+            "fatigue",
+            5
+        ],
+        [
+            "douleur",
+            4
+        ],
+        [
+            "fièvre.",
+            3
+        ],
+        [
+            "toux",
+            3
+        ],
+        [
+            "courbatures",
+            2
+        ],
+        [
+            "maux",
+            2
+        ],
+        [
+            "diarrhée",
+            2
+        ],
+        [
+            "intermittente.",
+            2
+        ]
+    ],
+    "top_diagnostics": [
+        [
+            "paludisme simple.",
+            1
+        ],
+        [
+            "ascaridiose.",
+            1
+        ],
+        [
+            "anémie ferriprive.",
+            1
+        ],
+        [
+            "otite moyenne aiguë.",
+            1
+        ],
+        [
+            "crise d’asthme modérée.",
+            1
+        ],
+        [
+            "gastro-entérite virale.",
+            1
+        ],
+        [
+            "mycose cutanée .",
+            1
+        ],
+        [
+            "ulcère gastrique.",
+            1
+        ],
+        [
+            "hépatite virale b aiguë.",
+            1
+        ],
+        [
+            "syndrome grippal.",
+            1
+        ]
+    ],
+    "top_traitements": [
+        [
+            "paracetamol",
+            2
+        ],
+        [
+            "hydratation",
+            2
+        ],
+        [
+            "repos.",
+            2
+        ],
+        [
+            "analgésique",
+            2
+        ],
+        [
+            "anti-inflammatoire",
+            2
+        ],
+        [
+            "artésunate-amodiaquine pendant 3 jours + paracetamol 500 mg si fièvre.",
+            1
+        ],
+        [
+            "albendazole 400 mg dose unique.",
+            1
+        ],
+        [
+            "fer oral 80 mg/j pendant 3 mois + vitamine c.",
+            1
+        ],
+        [
+            "amoxicilline 50 mg/kg/j pendant 7 jours.",
+            1
+        ],
+        [
+            "salbutamol en nébulisation",
+            1
+        ]
+    ]
+}

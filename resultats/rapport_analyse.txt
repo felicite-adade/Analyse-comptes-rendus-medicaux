@@ -1,0 +1,29 @@
+RAPPORT D'ANALYSE MÉDICALE
+==========================
+
+Consultations analysées: 30
+Âge moyen des patients: 28.9 ans
+
+SYMPTÔMES FRÉQUENTS:
+- fièvre: 6 occurrences
+- douleurs: 5 occurrences
+- fatigue: 5 occurrences
+- douleur: 4 occurrences
+- fièvre.: 3 occurrences
+- toux: 3 occurrences
+- courbatures: 2 occurrences
+- maux: 2 occurrences
+- diarrhée: 2 occurrences
+- intermittente.: 2 occurrences
+
+DIAGNOSTICS RÉCURRENTS:
+- paludisme simple.: 1 cas
+- ascaridiose.: 1 cas
+- anémie ferriprive.: 1 cas
+- otite moyenne aiguë.: 1 cas
+- crise d’asthme modérée.: 1 cas
+- gastro-entérite virale.: 1 cas
+- mycose cutanée .: 1 cas
+- ulcère gastrique.: 1 cas
+- hépatite virale b aiguë.: 1 cas
+- syndrome grippal.: 1 cas

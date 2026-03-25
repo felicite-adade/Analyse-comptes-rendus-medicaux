@@ -1,0 +1,421 @@
+﻿numero,patient,age,date,motif_brut,symptomes,nombre_symptomes,antecedents,diagnostic_brut,diagnostic_nettoye,traitement_brut,traitements,recommandations,texte_complet,texte_nettoye,categorie_diagnostic,resume_auto
+1,Koffi Komlan,27,20 mars 2025  ,"Fièvre élevée, frissons, courbatures et maux de tête.  ","['fièvre', 'élevée', 'frissons', 'courbatures', 'maux', 'tête.']",6,Aucun antécédent notable.  ,Paludisme simple.  ,paludisme simple.,Artésunate-amodiaquine pendant 3 jours + Paracétamol 500 mg si fièvre.  ,['artésunate-amodiaquine pendant 3 jours + paracetamol 500 mg si fièvre.'],"Hydratation, repos et prévention par moustiquaire imprégnée.","Consultation 1: Paludisme
+Patient: Koffi Komlan, 27 ans  
+Date: 20 mars 2025  
+Motif de consultation: Fièvre élevée, frissons, courbatures et maux de tête.  
+Antécédents médicaux: Aucun antécédent notable.  
+Examens réalisés: Test de diagnostic rapide (TDR) positif au paludisme.  
+Diagnostic: Paludisme simple.  
+Traitement: Artésunate-amodiaquine pendant 3 jours + Paracétamol 500 mg si fièvre.  
+Recommandations: Hydratation, repos et prévention par moustiquaire imprégnée.","consultation paludisme patient koffi komlan an date mars 2025 motif consultation fièvre élevé frisson courbature mal tête   
+ antécédent médical aucun antécédent notable   
+ examen réaliser test diagnostic rapide tdr positif paludisme   
+ diagnostic paludisme simple   
+ traitement artésunate amodiaquin jour paracétamol 500 fièvre   
+ recommandation hydratation repos prévention moustiquaire imprégner",0,"Consultation 1: Paludisme Patient: Koffi Komlan, 27 ans Date: 20 mars 2025 Motif de consultation: Fièvre élevée, frissons, courbatures et maux de tête. Examens réalisés: Test de diagnostic rapide (TDR) positif au paludisme."
+10,Togo Yao,8,8 mars 2025  ,"Douleurs abdominales, diarrhée intermittente.  ","['douleurs', 'abdominales', 'diarrhée', 'intermittente.']",4,Aucun.  ,Ascaridiose.  ,ascaridiose.,Albendazole 400 mg dose unique.  ,['albendazole 400 mg dose unique.'],"Hygiène des mains, lavage des légumes.","Consultation 10: Infection parasitaire intestinale
+Patient: Togo Yao, 8 ans  
+Date: 8 mars 2025  
+Motif de consultation: Douleurs abdominales, diarrhée intermittente.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Coproculture : Ascaris lumbricoides.  
+Diagnostic: Ascaridiose.  
+Traitement: Albendazole 400 mg dose unique.  
+Recommandations: Hygiène des mains, lavage des légumes.","consultation infection parasitaire intestinal patient togo yao an date mars 2025 motif consultation douleur abdominal diarrhée intermittent   
+ antécédent médical aucun   
+ examen réaliser coproculture ascaris lumbricoides   
+ diagnostic ascaridiose   
+ traitement albendazole 400 dose unique   
+ recommandation hygiène main lavage légume",0,"Consultation 10: Infection parasitaire intestinale Patient: Togo Yao, 8 ans Date: 8 mars 2025 Motif de consultation: Douleurs abdominales, diarrhée intermittente. Recommandations: Hygiène des mains, lavage des légumes."
+11,Kossi Mawunyo,23,28 mars 2025  ,"Fatigue chronique, pâleur, essoufflement.  ","['fatigue', 'chronique', 'pâleur', 'essoufflement.']",4,Règles abondantes.  ,Anémie ferriprive.  ,anémie ferriprive.,Fer oral 80 mg/j pendant 3 mois + Vitamine C.  ,['fer oral 80 mg/j pendant 3 mois + vitamine c.'],"Alimentation riche en fer (viande rouge, légumes verts).","Consultation 11: Anémie ferriprive
+Patient: Kossi Mawunyo, 23 ans  
+Date: 28 mars 2025  
+Motif de consultation: Fatigue chronique, pâleur, essoufflement.  
+Antécédents médicaux: Règles abondantes.  
+Examens réalisés: NFS (Hb 9 g/dL), ferritine basse.  
+Diagnostic: Anémie ferriprive.  
+Traitement: Fer oral 80 mg/j pendant 3 mois + Vitamine C.  
+Recommandations: Alimentation riche en fer (viande rouge, légumes verts).","consultation anémie ferriprive patient kossi mawunyo an date mars 2025 motif consultation fatigue chronique pâleur essoufflemer   
+ antécédent médical règle abondant   
+ examen réaliser nfs ferritine bas   
+ diagnostic anémie ferriprive   
+ traitement fer oral mois vitamine   
+ recommandation alimentation riche fer viande rouge légume vert",0,"Consultation 11: Anémie ferriprive Patient: Kossi Mawunyo, 23 ans Date: 28 mars 2025 Motif de consultation: Fatigue chronique, pâleur, essoufflement. Recommandations: Alimentation riche en fer (viande rouge, légumes verts)."
+12,Améyo Dovi,4,22 mars 2025  ,"Douleur et écoulement auriculaire, fièvre.  ","['douleur', 'écoulement', 'auriculaire', 'fièvre.']",4,Rhumes fréquents.  ,Otite moyenne aiguë.  ,otite moyenne aiguë.,Amoxicilline 50 mg/kg/j pendant 7 jours.  ,['amoxicilline 50 mg/kg/j pendant 7 jours.'],"Éviter l’eau dans l’oreille, consultation de suivi après traitement.","Consultation 12: Otite moyenne aiguë
+Patient: Améyo Dovi, 4 ans  
+Date: 22 mars 2025  
+Motif de consultation: Douleur et écoulement auriculaire, fièvre.  
+Antécédents médicaux: Rhumes fréquents.  
+Examens réalisés: Otoscopie: tympan rouge et bombé.  
+Diagnostic: Otite moyenne aiguë.  
+Traitement: Amoxicilline 50 mg/kg/j pendant 7 jours.  
+Recommandations: Éviter l’eau dans l’oreille, consultation de suivi après traitement.","consultation otite moyen aigu patient améyo dovi an date mars 2025 motif consultation douleur écoulement auriculaire fièvre   
+ antécédent médical rhume fréquent   
+ examen réaliser otoscopie tympan rouge bombé   
+ diagnostic otite moyen aigu   
+ traitement amoxicilline jour   
+ recommandation éviter eau oreille consultation suivi traitement",0,"Consultation 12: Otite moyenne aiguë Patient: Améyo Dovi, 4 ans Date: 22 mars 2025 Motif de consultation: Douleur et écoulement auriculaire, fièvre. Recommandations: Éviter l’eau dans l’oreille, consultation de suivi après traitement."
+13,Komlan Afan,30,19 mars 2025  ,"Difficultés respiratoires, sifflements, oppression thoracique.  ","['difficultés', 'respiratoires', 'sifflements', 'oppression', 'thoracique.']",5,Asthme intermittent.  ,Crise d’asthme modérée.  ,crise d’asthme modérée.,"Salbutamol en nébulisation, corticothérapie orale courte.  ","['salbutamol en nébulisation', 'corticothérapie orale courte.']","Éviter allergènes, suivi avec pneumologue.","Consultation 13: Crise d’asthme
+Patient: Komlan Afan, 30 ans  
+Date: 19 mars 2025  
+Motif de consultation: Difficultés respiratoires, sifflements, oppression thoracique.  
+Antécédents médicaux: Asthme intermittent.  
+Examens réalisés: Peak flow réduit, saturation O2 à 93%.  
+Diagnostic: Crise d’asthme modérée.  
+Traitement: Salbutamol en nébulisation, corticothérapie orale courte.  
+Recommandations: Éviter allergènes, suivi avec pneumologue.","consultation crise asthme patient komlan afan an date mars 2025 motif consultation difficulté respiratoire sifflement oppression thoracique   
+ antécédent médical asthme intermitter   
+ examen réaliser peak flow réduit saturation    
+ diagnostic crise asthme modérer   
+ traitement salbutamol nébulisation corticothérapie oral court   
+ recommandation éviter allergène suivre pneumologue",2,"Consultation 13: Crise d’asthme Patient: Komlan Afan, 30 ans Date: 19 mars 2025 Motif de consultation: Difficultés respiratoires, sifflements, oppression thoracique. Examens réalisés: Peak flow réduit, saturation O2 à 93%."
+14,Adjo Sena,12,26 mars 2025  ,"Diarrhée aiguë, vomissements, fièvre modérée.  ","['diarrhée', 'aiguë', 'vomissements', 'fièvre', 'modérée.']",5,Aucun.  ,Gastro-entérite virale.  ,gastro-entérite virale.,"Réhydratation orale, antiémétique si nécessaire.  ","['réhydratation orale', 'antiémétique si nécessaire.']","Alimentation légère, surveillance hydratation.","Consultation 14: Gastro-entérite virale
+Patient: Adjo Sena, 12 ans  
+Date: 26 mars 2025  
+Motif de consultation: Diarrhée aiguë, vomissements, fièvre modérée.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Pas d’examen spécifique.  
+Diagnostic: Gastro-entérite virale.  
+Traitement: Réhydratation orale, antiémétique si nécessaire.  
+Recommandations: Alimentation légère, surveillance hydratation.","consultation gastro entérite viral patient adjo sener an date mars 2025 motif consultation diarrhée aigu vomissement fièvre modérer   
+ antécédent médical aucun   
+ examen réaliser examen   
+ diagnostic gastro entérite viral   
+ traitement réhydratation oral antiémétique nécessaire   
+ recommandation alimentation léger surveillance hydratation",1,"Consultation 14: Gastro-entérite virale Patient: Adjo Sena, 12 ans Date: 26 mars 2025 Motif de consultation: Diarrhée aiguë, vomissements, fièvre modérée. Examens réalisés: Pas d’examen spécifique."
+15,Koffi Eyram,18,30 mars 2025  ,Plaques rouges et squameuses sur les pieds.  ,"['plaques', 'rouges', 'squameuses', 'sur', 'les', 'pieds.']",6,Aucun.  ,Mycose cutanée (pied d’athlète).  ,mycose cutanée .,Antifongique local pendant 4 semaines.  ,['antifongique local pendant 4 semaines.'],"Hygiène rigoureuse, éviter l’humidité.","Consultation 15: Dermatomycose
+Patient: Koffi Eyram, 18 ans  
+Date: 30 mars 2025  
+Motif de consultation: Plaques rouges et squameuses sur les pieds.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Examen clinique évocateur.  
+Diagnostic: Mycose cutanée (pied d’athlète).  
+Traitement: Antifongique local pendant 4 semaines.  
+Recommandations: Hygiène rigoureuse, éviter l’humidité.","consultation dermatomycose patient koffi eyram an date mars 2025 motif consultation plaque rouge squameuse pied   
+ antécédent médical aucun   
+ examen réaliser examen clinique évocateur   
+ diagnostic mycos cutané pied athlète    
+ traitement antifongique local semaine   
+ recommandation hygiène rigoureux éviter humidité",0,"Consultation 15: Dermatomycose Patient: Koffi Eyram, 18 ans Date: 30 mars 2025 Motif de consultation: Plaques rouges et squameuses sur les pieds. Diagnostic: Mycose cutanée (pied d’athlète)."
+16,Mensah Kodjo,45,21 mars 2025  ,"Douleur épigastrique, brûlures postprandiales.  ","['douleur', 'épigastrique', 'brûlures', 'postprandiales.']",4,Consommation fréquente d’AINS.  ,Ulcère gastrique.  ,ulcère gastrique.,IPP (Oméprazole 20 mg 2x/j) + antibiothérapie.  ,['ipp  + antibiothérapie.'],"Éviter AINS, café, alcool.","Consultation 16: Ulcère gastrique
+Patient: Mensah Kodjo, 45 ans  
+Date: 21 mars 2025  
+Motif de consultation: Douleur épigastrique, brûlures postprandiales.  
+Antécédents médicaux: Consommation fréquente d’AINS.  
+Examens réalisés: Test Helicobacter pylori positif.  
+Diagnostic: Ulcère gastrique.  
+Traitement: IPP (Oméprazole 20 mg 2x/j) + antibiothérapie.  
+Recommandations: Éviter AINS, café, alcool.","consultation ulcère gastrique patient mensah kodjo an date mars 2025 motif consultation douleur épigastrique brûlure postprandial   
+ antécédent médical consommation fréquent ain   
+ examen réaliser test helicobacter pylori positif   
+ diagnostic ulcère gastrique   
+ traitement ipp oméprazole     antibiothérapie   
+ recommandation éviter ain café alcool",0,"Consultation 16: Ulcère gastrique Patient: Mensah Kodjo, 45 ans Date: 21 mars 2025 Motif de consultation: Douleur épigastrique, brûlures postprandiales. Antécédents médicaux: Consommation fréquente d’AINS."
+17,Ablavi Yawa,38,18 mars 2025  ,"Fatigue, ictère modéré.  ","['fatigue', 'ictère', 'modéré.']",3,Aucun.  ,Hépatite virale B aiguë.  ,hépatite virale b aiguë.,"Surveillance, repos, hydratation.  ","['surveillance', 'repos', 'hydratation.']","Éviter alcool, suivi hépatologique.","Consultation 17: Hépatite virale B
+Patient: Ablavi Yawa, 38 ans  
+Date: 18 mars 2025  
+Motif de consultation: Fatigue, ictère modéré.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Sérologie hépatite B positive (Ag HBs).  
+Diagnostic: Hépatite virale B aiguë.  
+Traitement: Surveillance, repos, hydratation.  
+Recommandations: Éviter alcool, suivi hépatologique.","consultation hépatite viral patient ablavi yawer an date mars 2025 motif consultation fatigue ictèr modérer   
+ antécédent médical aucun   
+ examen réaliser sérologie hépatite positif hbs    
+ diagnostic hépatite viral aigu   
+ traitement surveillance repos hydratation   
+ recommandation éviter alcool suivre hépatologiqu",1,"Consultation 17: Hépatite virale B Patient: Ablavi Yawa, 38 ans Date: 18 mars 2025 Motif de consultation: Fatigue, ictère modéré. Recommandations: Éviter alcool, suivi hépatologique."
+18,Atsu Komi,25,27 mars 2025  ,"Fièvre, courbatures, toux sèche.  ","['fièvre', 'courbatures', 'toux', 'sèche.']",4,Aucun.  ,Syndrome grippal.  ,syndrome grippal.,"Paracétamol, hydratation, repos.  ","['paracetamol', 'hydratation', 'repos.']","Isolement temporaire, lavage des mains fréquent.","Consultation 18: Syndrome grippal
+Patient: Atsu Komi, 25 ans  
+Date: 27 mars 2025  
+Motif de consultation: Fièvre, courbatures, toux sèche.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Pas d’examen spécifique.  
+Diagnostic: Syndrome grippal.  
+Traitement: Paracétamol, hydratation, repos.  
+Recommandations: Isolement temporaire, lavage des mains fréquent.","consultation syndrome grippal patient atsu komi an date mars 2025 motif consultation fièvre courbature toux sec   
+ antécédent médical aucun   
+ examen réaliser examen   
+ diagnostic syndrome grippal   
+ traitement paracétamol hydratation repos   
+ recommandation isolement temporaire lavage main fréquent",0,"Consultation 18: Syndrome grippal Patient: Atsu Komi, 25 ans Date: 27 mars 2025 Motif de consultation: Fièvre, courbatures, toux sèche. Recommandations: Isolement temporaire, lavage des mains fréquent."
+19,Dovi Amélie,7,24 mars 2025  ,Brûlure au bras après contact avec de l’eau bouillante.  ,"['brûlure', 'bras', 'après', 'contact', 'l’eau', 'bouillante.']",6,Aucun.  ,Brûlure du second degré superficiel.  ,brûlure du second degré superficiel.,"Désinfection, pansement gras, antalgique.  ","['désinfection', 'pansement gras', 'analgésique.']","Surveillance de l’évolution, éviter exposition au soleil.","Consultation 19: Brûlure du second degré
+Patient: Dovi Amélie, 7 ans  
+Date: 24 mars 2025  
+Motif de consultation: Brûlure au bras après contact avec de l’eau bouillante.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Inspection: phlyctènes, douleur importante.  
+Diagnostic: Brûlure du second degré superficiel.  
+Traitement: Désinfection, pansement gras, antalgique.  
+Recommandations: Surveillance de l’évolution, éviter exposition au soleil.","consultation brûlure second degré patient dovi améli an date mars 2025 motif consultation brûlure bras contact eau bouillant   
+ antécédent médical aucun   
+ examen réaliser inspection phlyctène douleur important   
+ diagnostic brûlure second degré superficiel   
+ traitement désinfection pansemer gras antalgique   
+ recommandation surveillance évolution éviter exposition soleil",0,"Consultation 19: Brûlure du second degré Patient: Dovi Amélie, 7 ans Date: 24 mars 2025 Motif de consultation: Brûlure au bras après contact avec de l’eau bouillante. Examens réalisés: Inspection: phlyctènes, douleur importante."
+2,Afi Adjo,34,18 mars 2025  ,"Fièvre persistante, maux de ventre, fatigue intense.  ","['fièvre', 'persistante', 'maux', 'ventre', 'fatigue', 'intense.']",6,Épisodes de fièvre typhoïde récurrents.  ,Fièvre typhoïde.  ,fièvre typhoïde.,Ciprofloxacine 500 mg 2x/j pendant 10 jours.  ,['ciprofloxacine 500 mg 2x/j pendant 10 jours.'],"Boire de l'eau potable, éviter les aliments crus.","Consultation 2: Fièvre Typhoïde
+Patient: Afi Adjo, 34 ans  
+Date: 18 mars 2025  
+Motif de consultation: Fièvre persistante, maux de ventre, fatigue intense.  
+Antécédents médicaux: Épisodes de fièvre typhoïde récurrents.  
+Examens réalisés: Widal positif, hémoculture en attente.  
+Diagnostic: Fièvre typhoïde.  
+Traitement: Ciprofloxacine 500 mg 2x/j pendant 10 jours.  
+Recommandations: Boire de l'eau potable, éviter les aliments crus.","consultation fièvre typhoïde patient afi adjo an date mars 2025 motif consultation fièvre persistant mal ventre fatigue intense   
+ antécédent médical épisode fièvre typhoïde récurrent   
+ examen réaliser widal positif hémoculture attente   
+ diagnostic fièvre typhoïde   
+ traitement ciprofloxacine 500 jour   
+ recommandation boire eau potable éviter aliment cru",0,"Consultation 2: Fièvre Typhoïde Patient: Afi Adjo, 34 ans Date: 18 mars 2025 Motif de consultation: Fièvre persistante, maux de ventre, fatigue intense. Examens réalisés: Widal positif, hémoculture en attente."
+20,Kossi Mensan,55,29 mars 2025  ,Douleur lombaire irradiant dans la jambe droite.  ,"['douleur', 'lombaire', 'irradiant', 'dans', 'jambe', 'droite.']",6,Douleurs dorsales récurrentes.  ,Sciatique.  ,sciatique.,"Antalgique, AINS, kinésithérapie.  ","['analgésique', 'anti-inflammatoire', 'kinésithérapie.']","Éviter port de charges lourdes, exercices de renforcement.","Consultation 20: Sciatique
+Patient: Kossi Mensan, 55 ans  
+Date: 29 mars 2025  
+Motif de consultation: Douleur lombaire irradiant dans la jambe droite.  
+Antécédents médicaux: Douleurs dorsales récurrentes.  
+Examens réalisés: Signe de Lasègue positif.  
+Diagnostic: Sciatique.  
+Traitement: Antalgique, AINS, kinésithérapie.  
+Recommandations: Éviter port de charges lourdes, exercices de renforcement.","consultation sciatique patient kossi mensan an date mars 2025 motif consultation douleur lombaire irradier jambe droite   
+ antécédent médical douleur dorsal récurrent   
+ examen réaliser signe lasègue positif   
+ diagnostic sciatique   
+ traitement antalgique ain kinésithérapie   
+ recommandation éviter port charge lourd exercice renforcement",0,"Consultation 20: Sciatique Patient: Kossi Mensan, 55 ans Date: 29 mars 2025 Motif de consultation: Douleur lombaire irradiant dans la jambe droite. Recommandations: Éviter port de charges lourdes, exercices de renforcement."
+21,Abla Kossi,5,2 avril 2025  ,"Rougeur oculaire, écoulement purulent, démangeaisons.  ","['rougeur', 'oculaire', 'écoulement', 'purulent', 'démangeaisons.']",5,Aucun.  ,Conjonctivite bactérienne.  ,conjonctivite bactérienne.,Collyre antibiotique (Tobramycine) 3x/j pendant 7 jours.  ,['collyre antibiotique  3x/j pendant 7 jours.'],"Hygiène des mains, éviter le partage de serviettes.","Consultation 21: Conjonctivite bactérienne
+Patient: Abla Kossi, 5 ans  
+Date: 2 avril 2025  
+Motif de consultation: Rougeur oculaire, écoulement purulent, démangeaisons.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Examen clinique évocateur.  
+Diagnostic: Conjonctivite bactérienne.  
+Traitement: Collyre antibiotique (Tobramycine) 3x/j pendant 7 jours.  
+Recommandations: Hygiène des mains, éviter le partage de serviettes.","consultation conjonctivite bactérien patient abler kossi an date avril 2025 motif consultation rougeur oculaire écoulement puruler démangeaison   
+ antécédent médical aucun   
+ examen réaliser examen clinique évocateur   
+ diagnostic conjonctivite bactérien   
+ traitement collyre antibiotique tobramycine jour   
+ recommandation hygiène main éviter partage serviette",0,"Consultation 21: Conjonctivite bactérienne Patient: Abla Kossi, 5 ans Date: 2 avril 2025 Motif de consultation: Rougeur oculaire, écoulement purulent, démangeaisons. Traitement: Collyre antibiotique (Tobramycine) 3x/j pendant 7 jours."
+22,Komlan Mawuli,48,31 mars 2025  ,Fourmillements et douleurs nocturnes à la main droite.  ,"['fourmillements', 'douleurs', 'nocturnes', 'main', 'droite.']",5,Travail manuel intensif.  ,Syndrome du canal carpien.  ,syndrome du canal carpien.,"Attelle nocturne, anti-inflammatoires oraux.  ","['attelle nocturne', 'anti-inflammatoires oraux.']","Éviter les mouvements répétitifs, consultation neurologique si aggravation.","Consultation 22: Syndrome du canal carpien
+Patient: Komlan Mawuli, 48 ans  
+Date: 31 mars 2025  
+Motif de consultation: Fourmillements et douleurs nocturnes à la main droite.  
+Antécédents médicaux: Travail manuel intensif.  
+Examens réalisés: Test de Phalen positif.  
+Diagnostic: Syndrome du canal carpien.  
+Traitement: Attelle nocturne, anti-inflammatoires oraux.  
+Recommandations: Éviter les mouvements répétitifs, consultation neurologique si aggravation.","consultation syndrome canal carpien patient komlan mawuli an date mars 2025 motif consultation fourmillement douleur nocturne main droite   
+ antécédent médical travail manuel intensif   
+ examen réaliser test phalen positif   
+ diagnostic syndrome canal carpien   
+ traitement attelle nocturne anti inflammatoire oral   
+ recommandation éviter mouvement répétitif consultation neurologique aggravation",0,"Consultation 22: Syndrome du canal carpien Patient: Komlan Mawuli, 48 ans Date: 31 mars 2025 Motif de consultation: Fourmillements et douleurs nocturnes à la main droite. Antécédents médicaux: Travail manuel intensif."
+23,Afi Dossou,12,3 avril 2025  ,"Douleurs articulaires migratrices, fièvre.  ","['douleurs', 'articulaires', 'migratrices', 'fièvre.']",4,Angine non traitée récemment.  ,Rhumatisme articulaire aigu.  ,rhumatisme articulaire aigu.,"Pénicilline G retard, anti-inflammatoires.  ","['pénicilline g retard', 'anti-inflammatoires.']","Surveillance cardiaque, prévention des rechutes.","Consultation 23: Rhumatisme articulaire aigu
+Patient: Afi Dossou, 12 ans  
+Date: 3 avril 2025  
+Motif de consultation: Douleurs articulaires migratrices, fièvre.  
+Antécédents médicaux: Angine non traitée récemment.  
+Examens réalisés: ASLO élevé, CRP augmentée.  
+Diagnostic: Rhumatisme articulaire aigu.  
+Traitement: Pénicilline G retard, anti-inflammatoires.  
+Recommandations: Surveillance cardiaque, prévention des rechutes.","consultation rhumatisme articulaire aigu patient afi dossou an date avril 2025 motif consultation douleur articulaire migratricer fièvre   
+ antécédent médical angine non traiter récemment   
+ examen réaliser aslo élevé crp augmenter   
+ diagnostic rhumatisme articulaire aigu   
+ traitement pénicilline retard anti inflammatoire   
+ recommandation surveillance cardiaque prévention rechute",0,"Consultation 23: Rhumatisme articulaire aigu Patient: Afi Dossou, 12 ans Date: 3 avril 2025 Motif de consultation: Douleurs articulaires migratrices, fièvre. Examens réalisés: ASLO élevé, CRP augmentée."
+24,Edem Koffi,6,5 avril 2025  ,"Éruptions cutanées prurigineuses, fièvre modérée.  ","['éruptions', 'cutanées', 'prurigineuses', 'fièvre', 'modérée.']",5,Aucun.  ,Varicelle.  ,varicelle.,"Antihistaminique, antiseptique local.  ","['antihistaminique', 'antiseptique local.']","Éviter le grattage, isolement temporaire.","Consultation 24: Varicelle
+Patient: Edem Koffi, 6 ans  
+Date: 5 avril 2025  
+Motif de consultation: Éruptions cutanées prurigineuses, fièvre modérée.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Diagnostic clinique.  
+Diagnostic: Varicelle.  
+Traitement: Antihistaminique, antiseptique local.  
+Recommandations: Éviter le grattage, isolement temporaire.","consultation varicell patient edem koffi an date avril 2025 motif consultation éruption cutané prurigineux fièvre modérer   
+ antécédent médical aucun   
+ examen réaliser diagnostic clinique   
+ diagnostic varicell   
+ traitement antihistaminique antiseptique local   
+ recommandation éviter grattage isolement temporaire",0,"Consultation 24: Varicelle Patient: Edem Koffi, 6 ans Date: 5 avril 2025 Motif de consultation: Éruptions cutanées prurigineuses, fièvre modérée. Recommandations: Éviter le grattage, isolement temporaire."
+25,Ablavi Sonia,32,1er avril 2025  ,"Brûlures mictionnelles, envie fréquente d’uriner.  ","['brûlures', 'mictionnelles', 'envie', 'fréquente', 'd’uriner.']",5,Cystites récidivantes.  ,Infection urinaire basse.  ,infection urinaire basse.,Fosfomycine dose unique.  ,['fosfomycine dose unique.'],"Boire beaucoup d’eau, éviter la rétention urinaire.","Consultation 25: Cystite
+Patient: Ablavi Sonia, 32 ans  
+Date: 1er avril 2025  
+Motif de consultation: Brûlures mictionnelles, envie fréquente d’uriner.  
+Antécédents médicaux: Cystites récidivantes.  
+Examens réalisés: BU positive aux nitrites et leucocytes.  
+Diagnostic: Infection urinaire basse.  
+Traitement: Fosfomycine dose unique.  
+Recommandations: Boire beaucoup d’eau, éviter la rétention urinaire.","consultation cystite patient ablavi sonia an date premier avril 2025 motif consultation brûlure mictionnel envie fréquent uriner   
+ antécédent médical cystite récidivante   
+ examen réaliser positif nitrite leucocyte   
+ diagnostic infection urinaire bas   
+ traitement fosfomycin doser unique   
+ recommandation boire beaucoup eau éviter rétention urinaire",0,"Consultation 25: Cystite Patient: Ablavi Sonia, 32 ans Date: 1er avril 2025 Motif de consultation: Brûlures mictionnelles, envie fréquente d’uriner. Recommandations: Boire beaucoup d’eau, éviter la rétention urinaire."
+26,Kodjo Mensah,65,4 avril 2025  ,"Essoufflement au moindre effort, œdèmes des membres inférieurs.  ","['essoufflement', 'moindre', 'effort', 'œdèmes', 'des', 'membres', 'inférieurs.']",7,Hypertension artérielle.  ,Insuffisance cardiaque.  ,insuffisance cardiaque.,"Diurétiques, IEC.  ","['diurétiques', 'iec.']","Réduction du sel, suivi cardiologique.","Consultation 26: Insuffisance cardiaque
+Patient: Kodjo Mensah, 65 ans  
+Date: 4 avril 2025  
+Motif de consultation: Essoufflement au moindre effort, œdèmes des membres inférieurs.  
+Antécédents médicaux: Hypertension artérielle.  
+Examens réalisés: ECG: hypertrophie ventriculaire gauche, BNP élevé.  
+Diagnostic: Insuffisance cardiaque.  
+Traitement: Diurétiques, IEC.  
+Recommandations: Réduction du sel, suivi cardiologique.","consultation insuffisance cardiaque patient kodjo mensah an date avril 2025 motif consultation essoufflemer moindre effort œdème membre inférieur   
+ antécédent médical hypertension artériel   
+ examen réaliser ecg hypertrophie ventriculaire gauche bnp élevé   
+ diagnostic insuffisance cardiaque   
+ traitement diurétique iec   
+ recommandation réduction sel suivi cardiologique",0,"Consultation 26: Insuffisance cardiaque Patient: Kodjo Mensah, 65 ans Date: 4 avril 2025 Motif de consultation: Essoufflement au moindre effort, œdèmes des membres inférieurs. Examens réalisés: ECG: hypertrophie ventriculaire gauche, BNP élevé."
+27,Améyo Yao,42,6 avril 2025  ,"Gêne dans l’aine, tuméfaction intermittente.  ","['gêne', 'dans', 'l’aine', 'tuméfaction', 'intermittente.']",5,Aucun.  ,Hernie inguinale non compliquée.  ,hernie inguinale non compliquée.,Chirurgie programmée.  ,['chirurgie programmée.'],"Éviter le port de charges lourdes, surveillance.","Consultation 27: Hernie inguinale
+Patient: Améyo Yao, 42 ans  
+Date: 6 avril 2025  
+Motif de consultation: Gêne dans l’aine, tuméfaction intermittente.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Palpation: masse réductible à l’effort.  
+Diagnostic: Hernie inguinale non compliquée.  
+Traitement: Chirurgie programmée.  
+Recommandations: Éviter le port de charges lourdes, surveillance.","consultation hernie inguinal patient améyo yao an date avril 2025 motif consultation gêne aine tuméfaction intermittent   
+ antécédent médical aucun   
+ examen réaliser palpation masse réductible effort   
+ diagnostic hernie inguinal non compliqué   
+ traitement chirurgie programmer   
+ recommandation éviter port charge lourd surveillance",4,"Consultation 27: Hernie inguinale Patient: Améyo Yao, 42 ans Date: 6 avril 2025 Motif de consultation: Gêne dans l’aine, tuméfaction intermittente. Traitement: Chirurgie programmée."
+28,Dovi Komivi,37,7 avril 2025  ,"Douleur dentaire intense, gonflement de la joue.  ","['douleur', 'dentaire', 'intense', 'gonflement', 'joue.']",5,Soins dentaires irréguliers.  ,Abcès dentaire.  ,abcès dentaire.,"Amoxicilline-acide clavulanique, drainage par dentiste.  ","['amoxicilline-acide clavulanique', 'drainage par dentiste.']","Bonne hygiène bucco-dentaire, suivi chez un dentiste.","Consultation 28: Abcès dentaire
+Patient: Dovi Komivi, 37 ans  
+Date: 7 avril 2025  
+Motif de consultation: Douleur dentaire intense, gonflement de la joue.  
+Antécédents médicaux: Soins dentaires irréguliers.  
+Examens réalisés: Inspection: tuméfaction gingivale, pus visible.  
+Diagnostic: Abcès dentaire.  
+Traitement: Amoxicilline-acide clavulanique, drainage par dentiste.  
+Recommandations: Bonne hygiène bucco-dentaire, suivi chez un dentiste.","consultation abcès dentaire patient dovi komivi an date avril 2025 motif consultation douleur dentaire intense gonflement joue   
+ antécédent médical soin dentaire irrégulier   
+ examen réaliser inspection tuméfaction gingival pouvoir visible   
+ diagnostic abcès dentaire   
+ traitement amoxicilline acide clavulaniqu drainage dentiste   
+ recommandation bon hygiène bucco dentaire suivre dentiste",0,"Consultation 28: Abcès dentaire Patient: Dovi Komivi, 37 ans Date: 7 avril 2025 Motif de consultation: Douleur dentaire intense, gonflement de la joue. Recommandations: Bonne hygiène bucco-dentaire, suivi chez un dentiste."
+29,Adjo Sena,29,8 avril 2025  ,"Céphalées pulsatiles, nausées, photophobie.  ","['cephalée', 'pulsatiles', 'nausées', 'photophobie.']",4,Épisodes migraineux fréquents.  ,Migraine sans aura.  ,migraine sans aura.,"AINS, triptan si crise sévère.  ","['anti-inflammatoire', 'triptan si crise sévère.']","Éviter les déclencheurs connus, relaxation.","Consultation 29: Migraine
+Patient: Adjo Sena, 29 ans  
+Date: 8 avril 2025  
+Motif de consultation: Céphalées pulsatiles, nausées, photophobie.  
+Antécédents médicaux: Épisodes migraineux fréquents.  
+Examens réalisés: Examen neurologique normal.  
+Diagnostic: Migraine sans aura.  
+Traitement: AINS, triptan si crise sévère.  
+Recommandations: Éviter les déclencheurs connus, relaxation.","consultation migraine patient adjo sener an date avril 2025 motif consultation céphalée pulsatile nausée photophobi   
+ antécédent médical épisode migraineux fréquent   
+ examen réaliser examen neurologique normal   
+ diagnostic migraine   
+ traitement ain triptan crise sévère   
+ recommandation éviter déclencheur connu relaxation",0,"Consultation 29: Migraine Patient: Adjo Sena, 29 ans Date: 8 avril 2025 Motif de consultation: Céphalées pulsatiles, nausées, photophobie. Traitement: AINS, triptan si crise sévère."
+3,Yao Mawuli,19,22 mars 2025  ,"Douleurs intenses aux membres, fatigue.  ","['douleurs', 'intenses', 'aux', 'membres', 'fatigue.']",5,Drépanocytose homozygote SS.  ,Crise vaso-occlusive drépanocytaire.  ,crise vaso-occlusive drépanocytaire.,"Hydratation IV, antalgiques (Tramadol), oxygénothérapie.  ","['hydratation iv', 'analgésique', 'oxygénothérapie.']","Éviter le froid, hydratation régulière.","Consultation 3: Drépanocytose - Crise vaso-occlusive
+Patient: Yao Mawuli, 19 ans  
+Date: 22 mars 2025  
+Motif de consultation: Douleurs intenses aux membres, fatigue.  
+Antécédents médicaux: Drépanocytose homozygote SS.  
+Examens réalisés: Hémogramme (Hb 7 g/dL), CRP élevée.  
+Diagnostic: Crise vaso-occlusive drépanocytaire.  
+Traitement: Hydratation IV, antalgiques (Tramadol), oxygénothérapie.  
+Recommandations: Éviter le froid, hydratation régulière.","consultation drépanocytose crise vaso occlusif patient yao mawuli an date mars 2025 motif consultation douleur intense membre fatigue   
+ antécédent médical drépanocytose homozygote   
+ examen réaliser hémogramme crp élevé   
+ diagnostic crise vaso occlusif drépanocytaire   
+ traitement hydratation antalgique tramadol oxygénothérapie   
+ recommandation éviter froid hydratation régulier",2,"Consultation 3: Drépanocytose - Crise vaso-occlusive Patient: Yao Mawuli, 19 ans Date: 22 mars 2025 Motif de consultation: Douleurs intenses aux membres, fatigue. Traitement: Hydratation IV, antalgiques (Tramadol), oxygénothérapie."
+30,Mawuli Atsou,54,9 avril 2025  ,"Fatigue, prise de poids, frilosité.  ","['fatigue', 'prise', 'poids', 'frilosité.']",4,Aucun.  ,Hypothyroïdie.  ,hypothyroïdie.,Levothyroxine 50 µg/j.  ,['levothyroxine 50 µg/j.'],"Suivi endocrinologique, bilan sanguin régulier.","Consultation 30: Hypothyroïdie
+Patient: Mawuli Atsou, 54 ans  
+Date: 9 avril 2025  
+Motif de consultation: Fatigue, prise de poids, frilosité.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: TSH élevée, T4 basse.  
+Diagnostic: Hypothyroïdie.  
+Traitement: Levothyroxine 50 µg/j.  
+Recommandations: Suivi endocrinologique, bilan sanguin régulier.","consultation hypothyroïdie patient mawuli atsou an date avril 2025 motif consultation fatigue prise poids frilosité   
+ antécédent médical aucun   
+ examen réaliser tsh élevé bas   
+ diagnostic hypothyroïdie   
+ traitement levothyroxine   
+ recommandation suivre endocrinologique bilan sanguin régulier",0,"Consultation 30: Hypothyroïdie Patient: Mawuli Atsou, 54 ans Date: 9 avril 2025 Motif de consultation: Fatigue, prise de poids, frilosité. Recommandations: Suivi endocrinologique, bilan sanguin régulier."
+4,Mensah Kossi,42,10 mars 2025  ,"Toux persistante depuis 3 semaines, amaigrissement.  ","['toux', 'persistante', 'depuis', 'semaines', 'amaigrissement.']",5,Aucun.  ,Tuberculose pulmonaire.  ,tuberculose pulmonaire.,Rifampicine + Isoniazide + Pyrazinamide + Ethambutol (6 mois).  ,['rifampicine + isoniazide + pyrazinamide + ethambutol .'],"Isolement temporaire, suivi strict du traitement.","Consultation 4: Tuberculose pulmonaire
+Patient: Mensah Kossi, 42 ans  
+Date: 10 mars 2025  
+Motif de consultation: Toux persistante depuis 3 semaines, amaigrissement.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Test de tuberculose (GeneXpert) positif.  
+Diagnostic: Tuberculose pulmonaire.  
+Traitement: Rifampicine + Isoniazide + Pyrazinamide + Ethambutol (6 mois).  
+Recommandations: Isolement temporaire, suivi strict du traitement.","consultation tuberculose pulmonaire patient mensah kossi an date mars 2025 motif consultation toux persistante semaine amaigrissement   
+ antécédent médical aucun   
+ examen réaliser test tuberculose genexpert positif   
+ diagnostic tuberculose pulmonaire   
+ traitement rifampicine isoniazide pyrazinamide ethambutol mois    
+ recommandation isolement temporaire suivi strict traitement",0,"Consultation 4: Tuberculose pulmonaire Patient: Mensah Kossi, 42 ans Date: 10 mars 2025 Motif de consultation: Toux persistante depuis 3 semaines, amaigrissement. Recommandations: Isolement temporaire, suivi strict du traitement."
+5,Amavi Sonia,29,15 mars 2025  ,"Fièvre, douleurs musculaires, éruptions cutanées.  ","['fièvre', 'douleurs', 'musculaires', 'éruptions', 'cutanées.']",5,Aucun.  ,Dengue.  ,dengue.,"Paracétamol, hydratation orale renforcée.  ","['paracetamol', 'hydratation orale renforcée.']","Surveillance des signes de complications, repos.","Consultation 5: Dengue
+Patient: Amavi Sonia, 29 ans  
+Date: 15 mars 2025  
+Motif de consultation: Fièvre, douleurs musculaires, éruptions cutanées.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Test sérologique dengue IgM positif.  
+Diagnostic: Dengue.  
+Traitement: Paracétamol, hydratation orale renforcée.  
+Recommandations: Surveillance des signes de complications, repos.","consultation dengue patient amavi sonia an date mars 2025 motif consultation fièvre douleur musculaire éruption cutané   
+ antécédent médical aucun   
+ examen réaliser test sérologique dengu igm positif   
+ diagnostic dengue   
+ traitement paracétamol hydratation oral renforcer   
+ recommandation surveillance signe complication repos",3,"Consultation 5: Dengue Patient: Amavi Sonia, 29 ans Date: 15 mars 2025 Motif de consultation: Fièvre, douleurs musculaires, éruptions cutanées. Traitement: Paracétamol, hydratation orale renforcée."
+6,Abla Kodjo,3,5 mars 2025  ,"Retard de croissance, fatigue, œdèmes aux jambes.  ","['retard', 'croissance', 'fatigue', 'œdèmes', 'aux', 'jambes.']",6,Poids de naissance faible.  ,Malnutrition sévère (Kwashiorkor).  ,malnutrition sévère .,"Alimentation enrichie (Plumpy’Nut), supplémentation en vitamines.  ","['alimentation enrichie', 'supplémentation en vitamines.']","Suivi nutritionnel régulier, éducation alimentaire des parents.","Consultation 6: Malnutrition infantile
+Patient: Abla Kodjo, 3 ans  
+Date: 5 mars 2025  
+Motif de consultation: Retard de croissance, fatigue, œdèmes aux jambes.  
+Antécédents médicaux: Poids de naissance faible.  
+Examens réalisés: Mesure du périmètre brachial (PB: 11 cm).  
+Diagnostic: Malnutrition sévère (Kwashiorkor).  
+Traitement: Alimentation enrichie (Plumpy’Nut), supplémentation en vitamines.  
+Recommandations: Suivi nutritionnel régulier, éducation alimentaire des parents.","consultation malnutrition infantile patient abla kodjo an date mars 2025 motif consultation retard croissance fatigue œdème jambe   
+ antécédent médical poids naissance faible   
+ examen réaliser mesure périmètre brachial    
+ diagnostic malnutrition sévère kwashiorkor    
+ traitement alimentation enrichie plumpy nut supplémentation vitamine   
+ recommandation suivre nutritionnel régulier éducation alimentaire parent",0,"Consultation 6: Malnutrition infantile Patient: Abla Kodjo, 3 ans Date: 5 mars 2025 Motif de consultation: Retard de croissance, fatigue, œdèmes aux jambes. Traitement: Alimentation enrichie (Plumpy’Nut), supplémentation en vitamines."
+7,Agbessi Komivi,51,25 mars 2025  ,"Polyurie, polydipsie, perte de poids.  ","['polyurie', 'polydipsie', 'perte', 'poids.']",4,Surpoids.  ,Diabète de type 2.  ,diabète de type 2.,Metformine 850 mg 2x/j + Régime alimentaire équilibré.  ,['metformine 850 mg 2x/j + régime alimentaire équilibré.'],"Surveillance glycémique, activité physique régulière.","Consultation 7: Diabète de type 2
+Patient: Agbessi Komivi, 51 ans  
+Date: 25 mars 2025  
+Motif de consultation: Polyurie, polydipsie, perte de poids.  
+Antécédents médicaux: Surpoids.  
+Examens réalisés: Glycémie à jeun : 2,1 g/L, HbA1c : 8,5 %.  
+Diagnostic: Diabète de type 2.  
+Traitement: Metformine 850 mg 2x/j + Régime alimentaire équilibré.  
+Recommandations: Surveillance glycémique, activité physique régulière.","consultation diabète type patient agbessi komivi an date mars 2025 motif consultation polyurie polydipsi perte poids   
+ antécédent médical surpoids   
+ examen réaliser glycémie jeun hba1c     
+ diagnostic diabète type   
+ traitement metformine 850 régime alimentaire équilibré   
+ recommandation surveillance glycémique activité physique régulier",0,"Consultation 7: Diabète de type 2 Patient: Agbessi Komivi, 51 ans Date: 25 mars 2025 Motif de consultation: Polyurie, polydipsie, perte de poids. Traitement: Metformine 850 mg 2x/j + Régime alimentaire équilibré."
+8,Edem Koffi,6,12 mars 2025  ,"Toux sèche, rhinorrhée, fièvre.  ","['toux', 'sèche', 'rhinorrhée', 'fièvre.']",4,Aucun.  ,Bronchite virale.  ,bronchite virale.,"Antitussif, hydratation, repos.  ","['antitussif', 'hydratation', 'repos.']","Suivi en cas d’aggravation, éviter la fumée passive.","Consultation 8: Infection respiratoire aiguë
+Patient: Edem Koffi, 6 ans  
+Date: 12 mars 2025  
+Motif de consultation: Toux sèche, rhinorrhée, fièvre.  
+Antécédents médicaux: Aucun.  
+Examens réalisés: Auscultation: râles bronchiques.  
+Diagnostic: Bronchite virale.  
+Traitement: Antitussif, hydratation, repos.  
+Recommandations: Suivi en cas d’aggravation, éviter la fumée passive.","consultation infection respiratoire aigu patient edem koffi an date mars 2025 motif consultation toux sec rhinorrhée fièvre   
+ antécédent médical aucun   
+ examen réaliser auscultation râle bronchique   
+ diagnostic bronchite viral   
+ traitement antitussif hydratation repos   
+ recommandation suivre cas aggravation éviter fumée passif",1,"Consultation 8: Infection respiratoire aiguë Patient: Edem Koffi, 6 ans Date: 12 mars 2025 Motif de consultation: Toux sèche, rhinorrhée, fièvre. Recommandations: Suivi en cas d’aggravation, éviter la fumée passive."
+9,Akossiwa Mensah,60,17 mars 2025  ,"Céphalées, vertiges.  ","['cephalée', 'vertiges.']",2,HTA connue mais non suivie.  ,Hypertension artérielle non contrôlée.  ,hypertension artérielle non contrôlée.,Amlodipine 5 mg/j.  ,['amlodipine 5 mg/j.'],"Suivi régulier, régime pauvre en sel.","Consultation 9: Hypertension artérielle
+Patient: Akossiwa Mensah, 60 ans  
+Date: 17 mars 2025  
+Motif de consultation: Céphalées, vertiges.  
+Antécédents médicaux: HTA connue mais non suivie.  
+Examens réalisés: TA : 180/100 mmHg.  
+Diagnostic: Hypertension artérielle non contrôlée.  
+Traitement: Amlodipine 5 mg/j.  
+Recommandations: Suivi régulier, régime pauvre en sel.","consultation hypertension artériel patient akossiwa mensah an date mars 2025 motif consultation céphalée vertige   
+ antécédent médical hta connaître non suivre   
+ examen réaliser 180 100 mmhg   
+ diagnostic hypertension artériel non contrôler   
+ traitement amlodipine   
+ recommandation suivre régulier régime pauvre sel",4,"Consultation 9: Hypertension artérielle Patient: Akossiwa Mensah, 60 ans Date: 17 mars 2025 Motif de consultation: Céphalées, vertiges. Recommandations: Suivi régulier, régime pauvre en sel."
